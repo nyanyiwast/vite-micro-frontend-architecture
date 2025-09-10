@@ -13,6 +13,8 @@ function App() {
             Click Me
           </Button>
         </Suspense>
+        <br />
+        {/* <button onClick={methodDoesNotExist}>Break the world</button>; */}
       </div>
     </div>
   );
