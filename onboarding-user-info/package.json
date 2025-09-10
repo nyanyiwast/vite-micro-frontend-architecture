@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "vite --port 5001 --strictPort",
+    "build": "vite build --watch & vite preview --port 5001 --strictPort",
     "lint": "eslint .",
     "preview": "vite preview"
   },

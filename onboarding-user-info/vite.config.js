@@ -19,7 +19,7 @@ export default defineConfig({
     minify: false,
     cssCodeSplit: false,
   },
-  server: {
-    port: 5001,
-  },
+  // server: {
+  //   port: 5001,
+  // },
 });
