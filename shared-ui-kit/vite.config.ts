@@ -13,6 +13,7 @@ export default defineConfig({
       filename: 'remoteEntry.js',
       exposes: {
         './Button': './src/components/ui/button',
+        './NotificationAlert': './src/components/custom/NotificationAlert',
       },
       shared: ['react', 'react-dom'],
     }),
